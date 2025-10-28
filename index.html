@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Банковские счета - Демонстрация</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+        }
+        .info {
+            background: #e8f4fd;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Демонстрация работы с банковскими счетами</h1>
+        
+        <div class="info">
+            <p><strong>Откройте консоль разработчика для просмотра результатов:</strong></p>
+            <ul>
+                <li>Windows/Linux: F12 или Ctrl+Shift+I</li>
+                <li>Mac: Cmd+Option+I</li>
+            </ul>
+            <p>В консоли вы должны увидеть информацию о двух банковских счетах с разными значениями.</p>
+        </div>
+
+        <p>Создано 2 экземпляра класса SavingsAccount с разными параметрами:</p>
+        <ul>
+            <li>Счет 1: Иван Иванов, баланс 15000 RUB, ставка 7%</li>
+            <li>Счет 2: Мария Петрова, баланс 5000 USD, ставка 5%</li>
+        </ul>
+    </div>
+
+    <script type="module" src="./index.js"></script>
+</body>
+</html>
